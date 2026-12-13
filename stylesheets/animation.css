@@ -399,40 +399,40 @@
 }
 @keyframes disc-spin {
   0% {
-    background-position: -6.23vw -4.55vw;
+    background-position: -4.27vw -3.12vw;
   }
   9.09% {
-    background-position: -39.41vw -6.65vw;
+    background-position: -27.02vw -4.56vw;
   }
   18.18% {
-    background-position: -70.35vw -6.65vw;
+    background-position: -48.24vw -4.56vw;
   }
   27.27% {
-    background-position: -103.95vw -6.93vw;
+    background-position: -71.28vw -4.75vw;
   }
   36.36% {
-    background-position: -134.05vw -7.07vw;
+    background-position: -91.92vw -4.85vw;
   }
   45.45% {
-    background-position: -165.13vw -7.49vw;
+    background-position: -113.23vw -5.14vw;
   }
   54.55% {
-    background-position: -5.67vw -37.73vw;
+    background-position: -3.89vw -25.87vw;
   }
   63.64% {
-    background-position: -36.05vw -39.13vw;
+    background-position: -24.72vw -26.83vw;
   }
   72.73% {
-    background-position: -70.07vw -37.73vw;
+    background-position: -48.05vw -25.87vw;
   }
   81.82% {
-    background-position: -100.45vw -38.85vw;
+    background-position: -68.88vw -26.64vw;
   }
   90.91% {
-    background-position: -133.21vw -38.57vw;
+    background-position: -91.34vw -26.45vw;
   }
   100% {
-    background-position: -6.23vw -4.55vw;
+    background-position: -4.27vw -3.12vw;
   }
 }
 .disc {
@@ -446,4 +446,178 @@
 
 .disc:hover {
   animation-play-state: paused;
+}
+@keyframes wave-fade {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  35% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.wave {
+  opacity: 0;
+  animation: wave-fade 1.2s linear infinite;
+}
+
+.wave-2 {
+  animation-delay: 0.3s;
+}
+.wave-3 {
+  animation-delay: 0.6s;
+}
+.wave-4 {
+  animation-delay: 0.9s;
+}
+@keyframes triangle-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.triangle {
+  animation: triangle-spin 2.5s linear infinite;
+}
+
+.t-1 {
+  animation-duration: 3.3s;
+}
+.t-2 {
+  animation-duration: 1.5s;
+}
+.t-3 {
+  animation-duration: 2.9s;
+}
+.t-4 {
+  animation-duration: 1.5s;
+}
+.t-5 {
+  animation-duration: 3.3s;
+}
+.t-6 {
+  animation-duration: 1.5s;
+}
+.t-7 {
+  animation-duration: 3.7s;
+}
+.t-8 {
+  animation-duration: 1.8s;
+}
+.t-9 {
+  animation-duration: 3.3s;
+}
+.t-10 {
+  animation-duration: 2.1s;
+}
+.t-11 {
+  animation-duration: 3.7s;
+}
+.t-12 {
+  animation-duration: 1.5s;
+}
+.t-13 {
+  animation-duration: 2.5s;
+}
+.t-14 {
+  animation-duration: 3.3s;
+}
+.t-15 {
+  animation-duration: 1.5s;
+}
+.t-16 {
+  animation-duration: 3.3s;
+}
+.t-17 {
+  animation-duration: 3.7s;
+}
+.t-18 {
+  animation-duration: 2.1s;
+}
+.t-19 {
+  animation-duration: 2.1s;
+}
+.t-20 {
+  animation-duration: 3.3s;
+}
+.t-21 {
+  animation-duration: 2.9s;
+}
+.t-22 {
+  animation-duration: 1.8s;
+}
+.t-23 {
+  animation-duration: 2.9s;
+}
+.t-24 {
+  animation-duration: 1.5s;
+}
+.t-25 {
+  animation-duration: 1.5s;
+}
+.t-26 {
+  animation-duration: 1.5s;
+}
+.t-27 {
+  animation-duration: 1.8s;
+}
+.t-28 {
+  animation-duration: 1.8s;
+}
+.t-29 {
+  animation-duration: 1.5s;
+}
+.t-30 {
+  animation-duration: 1.5s;
+}
+.triangle:hover {
+  animation-play-state: paused;
+}
+.t-31 {
+  animation-duration: 2.9s;
+}
+.t-32 {
+  animation-duration: 1.5s;
+}
+.t-33 {
+  animation-duration: 3.7s;
+}
+.t-34 {
+  animation-duration: 2.9s;
+}
+.t-35 {
+  animation-duration: 3.3s;
+}
+.t-36 {
+  animation-duration: 2.9s;
+}
+.t-37 {
+  animation-duration: 2.1s;
+}
+.t-38 {
+  animation-duration: 1.5s;
+}
+.t-39 {
+  animation-duration: 3.7s;
+}
+.t-40 {
+  animation-duration: 3.7s;
+}
+.t-41 {
+  animation-duration: 2.5s;
+}
+.t-42 {
+  animation-duration: 1.5s;
 }
