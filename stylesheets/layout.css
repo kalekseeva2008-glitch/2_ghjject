@@ -1,0 +1,524 @@
+body {
+  font-family: "Overpass", Arial, Helvetica, sans-serif;
+}
+.page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.notes {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.note {
+  position: absolute;
+  bottom: -15px;
+  width: 60px;
+  height: auto;
+}
+
+.note-2,
+.note-7,
+.note-12,
+.note-17,
+.note-22,
+.note-26,
+.note-30,
+.note-35,
+.note-41,
+.note-45,
+.note-50,
+.note-54 {
+  width: 90px;
+}
+
+.note-1 {
+  left: 2%;
+}
+.note-2 {
+  left: 31%;
+}
+.note-3 {
+  left: 59%;
+}
+.note-4 {
+  left: 85%;
+}
+.note-5 {
+  left: 17%;
+}
+.note-6 {
+  left: 45%;
+}
+.note-7 {
+  left: 72%;
+}
+.note-8 {
+  left: 8%;
+}
+.note-9 {
+  left: 38%;
+}
+.note-10 {
+  left: 66%;
+}
+.note-11 {
+  left: 92%;
+}
+.note-12 {
+  left: 24%;
+}
+.note-13 {
+  left: 52%;
+}
+.note-14 {
+  left: 79%;
+}
+.note-15 {
+  left: 12%;
+}
+.note-16 {
+  left: 41%;
+}
+.note-17 {
+  left: 69%;
+}
+.note-18 {
+  left: 93%;
+}
+.note-19 {
+  left: 5%;
+}
+.note-20 {
+  left: 28%;
+}
+.note-21 {
+  left: 56%;
+}
+.note-22 {
+  left: 83%;
+}
+.note-23 {
+  left: 21%;
+}
+.note-24 {
+  left: 49%;
+}
+.note-25 {
+  left: 75%;
+}
+.note-26 {
+  left: 34%;
+}
+.note-27 {
+  left: 62%;
+}
+.note-28 {
+  left: 0%;
+}
+.note-29 {
+  left: 14%;
+}
+.note-30 {
+  left: 26%;
+}
+.note-31 {
+  left: 36%;
+}
+.note-32 {
+  left: 47%;
+}
+.note-33 {
+  left: 54%;
+}
+.note-34 {
+  left: 64%;
+}
+.note-35 {
+  left: 71%;
+}
+.note-36 {
+  left: 77%;
+}
+.note-37 {
+  left: 81%;
+}
+.note-38 {
+  left: 88%;
+}
+.note-39 {
+  left: 95%;
+}
+.note-40 {
+  left: 3%;
+}
+.note-41 {
+  left: 10%;
+}
+.note-42 {
+  left: 19%;
+}
+.note-43 {
+  left: 30%;
+}
+.note-44 {
+  left: 43%;
+}
+.note-45 {
+  left: 58%;
+}
+.note-46 {
+  left: 67%;
+}
+.note-47 {
+  left: 74%;
+}
+.note-48 {
+  left: 87%;
+}
+.note-49 {
+  left: 90%;
+}
+.note-50 {
+  left: 15%;
+}
+.note-51 {
+  left: 33%;
+}
+.note-52 {
+  left: 51%;
+}
+.note-53 {
+  left: 60%;
+}
+.note-54 {
+  left: 80%;
+}
+.note-55 {
+  left: 11%;
+}
+.note-56 {
+  left: 48%;
+}
+.note-57 {
+  left: 85%;
+}
+.note-58 {
+  left: 26%;
+}
+.note-59 {
+  left: 63%;
+}
+.note-60 {
+  left: 4%;
+}
+.note-61 {
+  left: 41%;
+}
+.note-62 {
+  left: 78%;
+}
+.note-63 {
+  left: 19%;
+}
+.note-64 {
+  left: 56%;
+}
+.note-65 {
+  left: 93%;
+}
+.note-66 {
+  left: 34%;
+}
+.note-67 {
+  left: 71%;
+}
+.note-68 {
+  left: 12%;
+}
+.note-69 {
+  left: 49%;
+}
+.note-70 {
+  left: 86%;
+}
+.note-71 {
+  left: 27%;
+}
+.note-72 {
+  left: 64%;
+}
+.note-73 {
+  left: 5%;
+}
+.note-74 {
+  left: 42%;
+}
+.note-75 {
+  left: 79%;
+}
+.note-76 {
+  left: 20%;
+}
+.note-77 {
+  left: 57%;
+}
+.note-78 {
+  left: 94%;
+}
+.note-79 {
+  left: 35%;
+}
+.note-80 {
+  left: 72%;
+}
+.note-81 {
+  left: 13%;
+}
+.note-82 {
+  left: 50%;
+}
+.note-83 {
+  left: 87%;
+}
+.note-84 {
+  left: 28%;
+}
+.note-85 {
+  left: 65%;
+}
+.note-86 {
+  left: 6%;
+}
+.note-87 {
+  left: 43%;
+}
+.note-88 {
+  left: 80%;
+}
+.note-89 {
+  left: 21%;
+}
+.note-90 {
+  left: 58%;
+}
+
+.note-58,
+.note-63,
+.note-67,
+.note-72,
+.note-76,
+.note-81,
+.note-85,
+.note-90 {
+  width: 75px;
+}
+.note-16,
+.note-25,
+.note-34,
+.note-43,
+.note-52,
+.note-61,
+.note-70,
+.note-79,
+.note-88 {
+  bottom: -40px;
+}
+
+.note-7 {
+  bottom: -55px;
+}
+
+.quote-marquee {
+  position: relative;
+  margin-top: 0;
+  width: 100%;
+  overflow: hidden;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  z-index: 1;
+}
+
+.quote-marquee-row {
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: max-content;
+  white-space: nowrap;
+  font-size: 34px;
+  padding: 4px 0;
+}
+.name {
+  margin: 0;
+  padding: 1rem;
+  font-size: 2.4vw;
+  font-weight: 400;
+  text-align: right;
+}
+
+.name span {
+  color: black;
+  transition: color 2s ease-out;
+}
+
+.name span:hover {
+  color: red;
+  transition: color 0.3s ease-out;
+}
+.keys {
+  display: flex;
+  height: 17vw;
+  margin-top: 0.5rem;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  border-left: 1px solid black;
+}
+
+.key {
+  position: relative;
+  flex: 1;
+  background-color: white;
+  border-right: 1px solid black;
+  transition: background-color 3.6s ease-out;
+}
+
+.key:hover {
+  transition: background-color 0.3s ease-out;
+}
+
+.key-black {
+  position: absolute;
+  top: 0;
+  right: -30%;
+  width: 60%;
+  height: 62%;
+  background-color: black;
+  z-index: 1;
+}
+.key:nth-child(1):hover {
+  background-color: lightcoral;
+}
+.key:nth-child(2):hover {
+  background-color: gold;
+}
+.key:nth-child(3):hover {
+  background-color: lightpink;
+}
+.key:nth-child(4):hover {
+  background-color: lightskyblue;
+}
+.key:nth-child(5):hover {
+  background-color: orange;
+}
+.key:nth-child(6):hover {
+  background-color: plum;
+}
+.key:nth-child(7):hover {
+  background-color: lightgreen;
+}
+.key:nth-child(8):hover {
+  background-color: salmon;
+}
+.key:nth-child(9):hover {
+  background-color: khaki;
+}
+.key:nth-child(10):hover {
+  background-color: violet;
+}
+.key:nth-child(11):hover {
+  background-color: lightblue;
+}
+.key:nth-child(12):hover {
+  background-color: palegreen;
+}
+.key:nth-child(13):hover {
+  background-color: lightsalmon;
+}
+.key:nth-child(14):hover {
+  background-color: thistle;
+}
+.key:nth-child(15):hover {
+  background-color: lightcoral;
+}
+.key:nth-child(16):hover {
+  background-color: gold;
+}
+.key:nth-child(17):hover {
+  background-color: lightpink;
+}
+.key:nth-child(18):hover {
+  background-color: lightskyblue;
+}
+.key:nth-child(19):hover {
+  background-color: orange;
+}
+.key:nth-child(20):hover {
+  background-color: plum;
+}
+.key:nth-child(21):hover {
+  background-color: lightgreen;
+}
+.key:nth-child(22):hover {
+  background-color: salmon;
+}
+.key:nth-child(23):hover {
+  background-color: khaki;
+}
+.key:nth-child(24):hover {
+  background-color: violet;
+}
+.key:nth-child(25):hover {
+  background-color: lightblue;
+}
+.key:nth-child(26):hover {
+  background-color: palegreen;
+}
+.key:nth-child(27):hover {
+  background-color: lightsalmon;
+}
+.key:nth-child(28):hover {
+  background-color: thistle;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.cell {
+  position: relative;
+  width: 50%;
+  overflow: hidden;
+}
+
+.cell-discs {
+  height: 34vw;
+  background-color: black;
+}
+
+.disc {
+  position: absolute;
+  width: 17.5vw;
+  height: 17.5vw;
+  border-radius: 50%;
+  background-image: url("../images/диск.png");
+  background-repeat: no-repeat;
+  background-size: 194.18vw 66.78vw;
+  background-position: -6.23vw -4.55vw;
+}
+
+.disc-1 {
+  left: 8%;
+  top: 10%;
+}
+
+.disc-2 {
+  left: 59%;
+  top: 44%;
+}

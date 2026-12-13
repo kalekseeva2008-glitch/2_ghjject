@@ -1,1 +1,449 @@
+@keyframes notes-fall {
+  0% {
+    transform: translateY(-260px) rotate(0deg);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  40% {
+    transform: translateY(0) rotate(360deg);
+    opacity: 1;
+  }
+  90% {
+    transform: translateY(0) rotate(360deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) rotate(360deg);
+    opacity: 0;
+  }
+}
 
+.note {
+  opacity: 0;
+  animation: notes-fall 4s linear infinite;
+}
+
+.note-1 {
+  animation-duration: 3.6s;
+  animation-delay: 0s;
+}
+.note-2 {
+  animation-duration: 4.2s;
+  animation-delay: 3.1s;
+}
+.note-3 {
+  animation-duration: 4.8s;
+  animation-delay: 1.2s;
+}
+.note-4 {
+  animation-duration: 5.5s;
+  animation-delay: 4.3s;
+}
+.note-5 {
+  animation-duration: 4.2s;
+  animation-delay: 2.4s;
+}
+.note-6 {
+  animation-duration: 4.8s;
+  animation-delay: 0.5s;
+}
+.note-7 {
+  animation-duration: 5.4s;
+  animation-delay: 3.5s;
+}
+.note-8 {
+  animation-duration: 4.1s;
+  animation-delay: 1.6s;
+}
+.note-9 {
+  animation-duration: 4.8s;
+  animation-delay: 4.7s;
+}
+.note-10 {
+  animation-duration: 5.4s;
+  animation-delay: 2.8s;
+}
+.note-11 {
+  animation-duration: 4.1s;
+  animation-delay: 0.9s;
+}
+.note-12 {
+  animation-duration: 4.7s;
+  animation-delay: 4s;
+}
+.note-13 {
+  animation-duration: 5.3s;
+  animation-delay: 2.1s;
+}
+.note-14 {
+  animation-duration: 4.1s;
+  animation-delay: 0.2s;
+}
+.note-15 {
+  animation-duration: 4.7s;
+  animation-delay: 3.3s;
+}
+.note-16 {
+  animation-duration: 5.3s;
+  animation-delay: 1.4s;
+}
+.note-17 {
+  animation-duration: 4s;
+  animation-delay: 4.4s;
+}
+.note-18 {
+  animation-duration: 4.6s;
+  animation-delay: 2.5s;
+}
+.note-19 {
+  animation-duration: 5.3s;
+  animation-delay: 0.6s;
+}
+.note-20 {
+  animation-duration: 4s;
+  animation-delay: 3.7s;
+}
+.note-21 {
+  animation-duration: 4.6s;
+  animation-delay: 1.8s;
+}
+.note-22 {
+  animation-duration: 5.2s;
+  animation-delay: 4.9s;
+}
+.note-23 {
+  animation-duration: 3.9s;
+  animation-delay: 3s;
+}
+.note-24 {
+  animation-duration: 4.6s;
+  animation-delay: 1.1s;
+}
+.note-25 {
+  animation-duration: 5.2s;
+  animation-delay: 4.2s;
+}
+.note-26 {
+  animation-duration: 3.9s;
+  animation-delay: 2.3s;
+}
+.note-27 {
+  animation-duration: 4.5s;
+  animation-delay: 0.3s;
+}
+.note-28 {
+  animation-duration: 5.1s;
+  animation-delay: 3.4s;
+}
+.note-29 {
+  animation-duration: 3.9s;
+  animation-delay: 1.5s;
+}
+.note-30 {
+  animation-duration: 4.5s;
+  animation-delay: 4.6s;
+}
+.note-31 {
+  animation-duration: 5.1s;
+  animation-delay: 2.7s;
+}
+.note-32 {
+  animation-duration: 3.8s;
+  animation-delay: 0.8s;
+}
+.note-33 {
+  animation-duration: 4.4s;
+  animation-delay: 3.9s;
+}
+.note-34 {
+  animation-duration: 5.1s;
+  animation-delay: 2s;
+}
+.note-35 {
+  animation-duration: 3.8s;
+  animation-delay: 0.1s;
+}
+.note-36 {
+  animation-duration: 4.4s;
+  animation-delay: 3.2s;
+}
+.note-37 {
+  animation-duration: 5s;
+  animation-delay: 1.2s;
+}
+.note-38 {
+  animation-duration: 3.7s;
+  animation-delay: 4.3s;
+}
+.note-39 {
+  animation-duration: 4.4s;
+  animation-delay: 2.4s;
+}
+.note-40 {
+  animation-duration: 5s;
+  animation-delay: 0.5s;
+}
+.note-41 {
+  animation-duration: 3.7s;
+  animation-delay: 3.6s;
+}
+.note-42 {
+  animation-duration: 4.3s;
+  animation-delay: 1.7s;
+}
+.note-43 {
+  animation-duration: 4.9s;
+  animation-delay: 4.8s;
+}
+.note-44 {
+  animation-duration: 3.7s;
+  animation-delay: 2.9s;
+}
+.note-45 {
+  animation-duration: 4.3s;
+  animation-delay: 1s;
+}
+.note-46 {
+  animation-duration: 4.9s;
+  animation-delay: 4.1s;
+}
+.note-47 {
+  animation-duration: 3.6s;
+  animation-delay: 2.1s;
+}
+.note-48 {
+  animation-duration: 4.2s;
+  animation-delay: 0.2s;
+}
+.note-49 {
+  animation-duration: 4.9s;
+  animation-delay: 3.3s;
+}
+.note-50 {
+  animation-duration: 5.5s;
+  animation-delay: 1.4s;
+}
+.note-51 {
+  animation-duration: 4.2s;
+  animation-delay: 4.5s;
+}
+.note-52 {
+  animation-duration: 4.8s;
+  animation-delay: 2.6s;
+}
+.note-53 {
+  animation-duration: 5.4s;
+  animation-delay: 0.7s;
+}
+.note-54 {
+  animation-duration: 4.2s;
+  animation-delay: 3.8s;
+}
+.note-55 {
+  animation-duration: 4.8s;
+  animation-delay: 1.9s;
+}
+.note-56 {
+  animation-duration: 5.4s;
+  animation-delay: 5s;
+}
+.note-57 {
+  animation-duration: 4.1s;
+  animation-delay: 3s;
+}
+.note-58 {
+  animation-duration: 4.7s;
+  animation-delay: 1.1s;
+}
+.note-59 {
+  animation-duration: 5.4s;
+  animation-delay: 4.2s;
+}
+.note-60 {
+  animation-duration: 4.1s;
+  animation-delay: 2.3s;
+}
+.note-61 {
+  animation-duration: 4.7s;
+  animation-delay: 0.4s;
+}
+.note-62 {
+  animation-duration: 5.3s;
+  animation-delay: 3.5s;
+}
+.note-63 {
+  animation-duration: 4s;
+  animation-delay: 1.6s;
+}
+.note-64 {
+  animation-duration: 4.7s;
+  animation-delay: 4.7s;
+}
+.note-65 {
+  animation-duration: 5.3s;
+  animation-delay: 2.8s;
+}
+.note-66 {
+  animation-duration: 4s;
+  animation-delay: 0.9s;
+}
+.note-67 {
+  animation-duration: 4.6s;
+  animation-delay: 4s;
+}
+.note-68 {
+  animation-duration: 5.2s;
+  animation-delay: 2s;
+}
+.note-69 {
+  animation-duration: 3.9s;
+  animation-delay: 0.1s;
+}
+.note-70 {
+  animation-duration: 4.6s;
+  animation-delay: 3.2s;
+}
+.note-71 {
+  animation-duration: 5.2s;
+  animation-delay: 1.3s;
+}
+.note-72 {
+  animation-duration: 3.9s;
+  animation-delay: 4.4s;
+}
+.note-73 {
+  animation-duration: 4.5s;
+  animation-delay: 2.5s;
+}
+.note-74 {
+  animation-duration: 5.1s;
+  animation-delay: 0.6s;
+}
+.note-75 {
+  animation-duration: 3.9s;
+  animation-delay: 3.7s;
+}
+.note-76 {
+  animation-duration: 4.5s;
+  animation-delay: 1.8s;
+}
+.note-77 {
+  animation-duration: 5.1s;
+  animation-delay: 4.9s;
+}
+.note-78 {
+  animation-duration: 3.8s;
+  animation-delay: 2.9s;
+}
+.note-79 {
+  animation-duration: 4.4s;
+  animation-delay: 1s;
+}
+.note-80 {
+  animation-duration: 5.1s;
+  animation-delay: 4.1s;
+}
+.note-81 {
+  animation-duration: 3.8s;
+  animation-delay: 2.2s;
+}
+.note-82 {
+  animation-duration: 4.4s;
+  animation-delay: 0.3s;
+}
+.note-83 {
+  animation-duration: 5s;
+  animation-delay: 3.4s;
+}
+.note-84 {
+  animation-duration: 3.7s;
+  animation-delay: 1.5s;
+}
+.note-85 {
+  animation-duration: 4.4s;
+  animation-delay: 4.6s;
+}
+.note-86 {
+  animation-duration: 5s;
+  animation-delay: 2.7s;
+}
+.note-87 {
+  animation-duration: 3.7s;
+  animation-delay: 0.8s;
+}
+.note-88 {
+  animation-duration: 4.3s;
+  animation-delay: 3.8s;
+}
+.note-89 {
+  animation-duration: 4.9s;
+  animation-delay: 1.9s;
+}
+.note-90 {
+  animation-duration: 3.7s;
+  animation-delay: 0s;
+}
+@keyframes quote-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.quote-marquee-row {
+  animation: quote-marquee 20s linear infinite;
+}
+@keyframes disc-spin {
+  0% {
+    background-position: -6.23vw -4.55vw;
+  }
+  9.09% {
+    background-position: -39.41vw -6.65vw;
+  }
+  18.18% {
+    background-position: -70.35vw -6.65vw;
+  }
+  27.27% {
+    background-position: -103.95vw -6.93vw;
+  }
+  36.36% {
+    background-position: -134.05vw -7.07vw;
+  }
+  45.45% {
+    background-position: -165.13vw -7.49vw;
+  }
+  54.55% {
+    background-position: -5.67vw -37.73vw;
+  }
+  63.64% {
+    background-position: -36.05vw -39.13vw;
+  }
+  72.73% {
+    background-position: -70.07vw -37.73vw;
+  }
+  81.82% {
+    background-position: -100.45vw -38.85vw;
+  }
+  90.91% {
+    background-position: -133.21vw -38.57vw;
+  }
+  100% {
+    background-position: -6.23vw -4.55vw;
+  }
+}
+.disc {
+  animation: disc-spin 1.1s infinite steps(1);
+}
+
+.disc-2 {
+  animation-duration: 1.4s;
+  animation-direction: reverse;
+}
+
+.disc:hover {
+  animation-play-state: paused;
+}
